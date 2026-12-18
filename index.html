@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="lo">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>ຮ້ານ - ຂາຍເຄື່ອງ ແລະ ສະຕ໋ອກ</title>
+<meta name="theme-color" content="#0A7C86">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="ຮ້ານ">
+<style>
+  html,body{margin:0;height:100%;background:#EEF3F4;font-family:system-ui,"Noto Sans Lao",sans-serif}
+  iframe{position:fixed;inset:0;width:100%;height:100%;border:0;background:#EEF3F4}
+  #msg{display:none;position:fixed;inset:0;padding:24px;align-content:center;text-align:center;line-height:1.6}
+  #msg img{width:96px;height:96px}
+  #msg a{color:#0A7C86;font-weight:700}
+</style>
+</head>
+<body>
+<!-- ======= ແກ້ແຖວດຽວນີ້: ວາງລິ້ງແອັບ (ລົງທ້າຍ /exec) ລະຫວ່າງເຄື່ອງໝາຍ " " ======= -->
+<script>var SCRIPT_URL = "https://script.google.com/macros/s/AKfycbxLZVpoBclNltyKexOGYCwrd6diwN0EAf9EYQ7ExR2WKX5cLvlReVtjxQl1jd7r2had/exec";</script>
+<!-- =================================================================== -->
+<iframe id="app" title="ຮ້ານ" allow="clipboard-write; fullscreen"></iframe>
+<div id="msg"><img src="icon-192.png" alt=""><h2>ຍັງບໍ່ໄດ້ຕັ້ງລິ້ງແອັບ</h2><p>ເປີດໄຟລ໌ <b>index.html</b> ແລ້ວວາງລິ້ງ <b>/exec</b> ໃນແຖວ <code>var SCRIPT_URL</code></p></div>
+<script>
+  (function(){
+    var f=document.getElementById('app'),m=document.getElementById('msg');
+    if(!/^https:\/\/script\.google\.com\/macros\/s\/[\w-]+\/exec/.test(SCRIPT_URL)){f.style.display='none';m.style.display='grid';return}
+    f.src=SCRIPT_URL;
+    if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('sw.js').catch(function(){})})}
+  })();
+</script>
+</body>
+</html>
