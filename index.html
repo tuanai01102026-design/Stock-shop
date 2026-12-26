@@ -29,7 +29,7 @@
   (function(){
     var f=document.getElementById('app'),m=document.getElementById('msg');
     if(!/^https:\/\/script\.google\.com\/macros\/s\/[\w-]+\/exec/.test(SCRIPT_URL)){f.style.display='none';m.style.display='grid';return}
-    f.src=SCRIPT_URL;
+   location.replace(SCRIPT_URL);return;
     if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('sw.js').catch(function(){})})}
   })();
 </script>
